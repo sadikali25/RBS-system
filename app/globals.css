@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #d85a30;
+  --brand-light: #faece7;
+  --brand-dark: #993c1d;
+  --success: #3b6d11;
+  --success-bg: #eaf3de;
+  --info: #185fa5;
+  --info-bg: #e6f1fb;
+  --purple: #534ab7;
+  --purple-bg: #eeedfe;
+  --warning: #854f0b;
+  --warning-bg: #faeeda;
+  --danger: #a32d2d;
+  --danger-bg: #fcebeb;
+  --page-bg: #f7f6f3;
+  --card-bg: #ffffff;
+  --sidebar-bg: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-muted: #6b6b6b;
+  --border: rgba(0, 0, 0, 0.1);
+}
+
+.dark {
+  --page-bg: #0f0f0f;
+  --card-bg: #1a1a1a;
+  --sidebar-bg: #141414;
+  --text-primary: #f0f0f0;
+  --text-muted: #9a9a9a;
+  --border: rgba(255, 255, 255, 0.1);
+  --brand-light: #2a1f1a;
+  --success-bg: #1a2410;
+  --info-bg: #0f1a28;
+  --purple-bg: #1e1c2e;
+  --warning-bg: #2a2410;
+  --danger-bg: #2a1515;
+}
+
+body {
+  background-color: var(--page-bg);
+  color: var(--text-primary);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-bill,
+  .print-bill * {
+    visibility: visible;
+  }
+  .print-bill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
